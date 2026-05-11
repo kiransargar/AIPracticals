@@ -1,0 +1,10 @@
+<!ELEMENT employees (employee+)>
+
+<!ELEMENT employee (name, department, salary)>
+<!ATTLIST employee 
+          id CDATA #REQUIRED
+          type CDATA #IMPLIED>
+
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT department (#PCDATA)>
+<!ELEMENT salary (#PCDATA)>
